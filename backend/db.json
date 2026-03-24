@@ -1,0 +1,53 @@
+{
+  "books": [
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 500,
+      "description": "This book teaches how small habits can lead to big success.",
+      "img": "https://tse4.mm.bing.net/th/id/OIP.bX8mHQa4gajwX7oWCok-tQHaIk?pid=Api&h=220&P=0",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "price": 399,
+      "description": "A book about financial education and wealth mindset.",
+      "img": "https://sp.yimg.com/ib/th?id=OPHS.VwYvY4b1oVjvdQ474C474&o=5&pid=21.1&w=174&h=174"
+    },
+    {
+      "id": "3",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 299,
+      "description": "A novel about following your dreams and destiny.",
+      "img": "https://theblurshop.com/wp-content/uploads/2023/11/The-ALchemist.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "price": 350,
+      "description": "This book explains the power of thoughts and success principles.",
+      "img": "https://cdn2.penguin.com.au/covers/original/9781585428960.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "price": 450,
+      "description": "Focus and productivity improvement techniques for success.",
+      "img": "https://tse1.mm.bing.net/th/id/OIP.mAupsN6B6KBHcX696qLHsQHaHa?pid=Api&h=220&P=0"
+    },
+    {
+      "id": "6e2c",
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "price": "420",
+      "description": "A spiritual guide to living in the present moment and achieving inner peace.",
+      "img": "https://m.media-amazon.com/images/I/71sBtM3Yi5L.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
